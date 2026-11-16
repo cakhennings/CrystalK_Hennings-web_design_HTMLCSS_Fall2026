@@ -34,6 +34,7 @@ tbody th, td{
 
 .navigationDiv{
     margin-top: 3rem;
+    width: 90%;
 }
 
 nav ul{
@@ -42,13 +43,14 @@ nav ul{
     margin-top: 10px;
     margin-left: 10px;
     background-color:#f1f1f1;
-    width:22.5%;
+    width:35%;
     border-radius: .6rem;
     box-shadow: 6px 6px 10px darkblue;   
 }
 
 nav ul a{
-    transition: 8ms ease-in-out; 
+    transition: background-color 10ms ease-in-out;
+    transition:color 8ms ease-in-out; 
     list-style-type: none;
     margin-right: auto;
     margin-left: auto;
@@ -61,27 +63,30 @@ nav ul a{
     border-radius: 20px;      
 }
 
-nav ul a:focus {
-  transform: scale(1.5) rotate(30deg);  
-  background-color: burlywood;    
-  color:rgb(56, 48, 3);;
-}
-
-nav ul a:hover {
-  transform: scale(1.5) rotate(30deg);  
-  background-color: gold;   
-  color:brown;
-}
-
-
 nav ul a li{
     text-decoration: none;
+    margin-left: 10px;
+    margin-right: 10px;
 }
 
 
 a:link{
     color: midnightblue;
 }
+
+nav ul a:hover {
+  transform: scale(1.5) rotate(360deg);  
+  background-color: gold;   
+  color:brown;
+}
+
+nav ul a:focus {
+  transform: scale(1.5) rotate(360deg);  
+  background-color: burlywood;    
+  color:rgb(56, 48, 3);
+}
+
+
 a:visited{
     color: magenta;
 }
