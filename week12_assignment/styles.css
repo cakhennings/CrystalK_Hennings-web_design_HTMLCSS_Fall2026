@@ -80,20 +80,10 @@ nav ul a:hover,:focus {
   color:rgb(56, 48, 3);
 }
 
-nav ul a:focus {  
-  background-color: burlywood;    
-  color:rgb(56, 48, 3);
-}
-
-
 a:visited{
     color: magenta;
 }
-/* a:hover{
-    color: green;
-    text-decoration:underline;
-    background-color: wheat;
-} */
+
 a:visited{
     color:saddlebrown;
 }
