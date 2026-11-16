@@ -74,14 +74,13 @@ a:link{
     color: midnightblue;
 }
 
-nav ul a:hover {
-  transform: scale(1.5) rotate(360deg);  
+nav ul a:hover,:focus {
+  transform: scale(1.5) rotate(45deg);  
   background-color: gold;   
-  color:brown;
+  color:rgb(56, 48, 3);
 }
 
-nav ul a:focus {
-  transform: scale(1.5) rotate(360deg);  
+nav ul a:focus {  
   background-color: burlywood;    
   color:rgb(56, 48, 3);
 }
@@ -111,7 +110,7 @@ caption{
     height: auto;
 }
 th{
-    font-size: 20px;
+    font-size: 22px;
     text-align: left;
 }
 
@@ -139,7 +138,7 @@ tfoot,tbody td{
 }
 
 tbody tr:nth-child(odd){    
-    transition: 4ms ease-in-out;
+    transition: background-color 6ms ease-in-out;
  
 }
 tbody tr:nth-child(odd):hover
@@ -147,7 +146,7 @@ tbody tr:nth-child(odd):hover
     color:darkmagenta;   
 }
 tbody tr:nth-child(even){
-    transition: 4ms ease-in-out; 
+    transition: background-color 6ms ease-in-out; 
 }
 
 tbody tr:nth-child(even):hover{    
@@ -160,7 +159,7 @@ tfoot {
 }
 
 tfoot tr td{
-    font-size: 18px;
+    font-size: 20px;
     transition: color 8ms ease-in;  
      transition: transform 10ms ease-in;     
     }
