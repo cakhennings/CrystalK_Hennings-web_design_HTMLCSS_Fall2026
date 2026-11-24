@@ -1,0 +1,150 @@
+﻿*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body
+{   display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    background-color: #f1f1f1;
+    color: midnightblue;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #bfd4f5;
+    height: 20%;
+    padding: .4rem;
+}
+
+.dashboard {
+    flex-grow: 1;
+    margin: 5px;
+    width: 100%;
+}
+
+
+ul li {
+    display: inline;
+    font-size: 25px;
+    background-color: white;
+    border-radius:35px;
+    padding:.3em;
+    text-decoration:none;
+    font-weight:525;
+    margin-right:5px;    
+}
+
+.sidebar {
+    flex: 0 0 8%;
+    background-color: #d9e8fc;
+    margin: 8px 2px;
+    border: 2px groove midnightblue;
+    padding: .8em;
+    font-size: 18px;
+    height: 89.5vh;
+}
+
+.content-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    flex-direction:row;
+}
+
+.card {
+    flex: 1 1 18.5%;
+    height: 350px;
+    margin-top: 5px;
+    background-color: #f2f2f2;
+    border: 1.1px solid midnightblue;
+    margin-right: .3rem;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 3px 4px 4px black;
+    transition: transform .8s ease-in-out, box-shadow .5s ease-out;
+
+}
+
+.special-card {
+    flex: 1 1 18.5%;    
+    align-self:flex-end;
+    height: 350px;
+    margin-top: 5px;
+    background-color: #f2f2f2;
+    border: 1.1px solid midnightblue;
+    margin-right: .3rem;
+    border-radius: 0 0 10px 10px;   
+}
+
+img{
+    border-radius:70px;
+    max-height:6rem;
+}
+
+
+h1 p{
+    text-align:end;
+    font-size:1.2em;
+    color:midnightblue;
+}
+
+h2{
+    flex-grow:1;
+    flex-shrink:0;
+    flex-basis:auto;
+    background-color:gray;
+    height:30%;
+    padding:8px;
+    text-align:center;
+    font-size:3em;
+    margin-top:10px;
+}
+
+h3 {
+    background-color: #b1d0fc;
+    padding: 1.3em;
+    border: 3px solid midnightblue;
+    font-family: Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    font-size: 23.5px;
+    text-align: center;
+    color: white;
+    margin-bottom: 3rem;
+}
+p{
+    padding-left:.6rem;
+    padding-right:.6rem;
+}
+
+.card, .special-card p {
+    font-size: 1.3em;
+    color: midnightblue;
+    font-family: 'Times New Roman', Times, serif;
+ }
+
+
+    .card:hover {
+        box-shadow: 6px 8px 8px orange;
+        transform: translateX(-5px) scaleX(1.05);
+    }
+
+footer {
+    padding: .8rem;
+    font-size: 22px;
+    font-weight: 535;
+    width: 100%;
+    height: auto;
+    background-color: #bfd4f5;
+    margin-top: 5px;
+    text-align: center;
+}
+
